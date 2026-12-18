@@ -32,6 +32,10 @@ export default function Pokedex() {
                     <p className="text-slate-400 mt-4">
                         Explorez les différentes générations Pokémon.
                     </p>
+
+                    <Link href = {`/Pokemon`}> 
+                        section recherche
+                    </Link>
                 </div>
 
                 {/* Générations */}
